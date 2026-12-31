@@ -86,7 +86,6 @@ A curated list of awesome job seeking resources
 Helpful for anything from career advice, cover letter generation to fine
 
 tuning your resume
-
 * [AimVantage](https://aimvantage.uk) - AI job preparation tool. Upload your CV and a job URL to get a complete prep pack in ~90 seconds: company intel, CV fit score, tailored cover letter (4 tones), mock interview questions with AI evaluation, and a pitch outline. Also offers 20+ free career tools (Cover Letter Roast, Ghost Job Detector, ATS Resume Scanner), no signup required.
 * [claude.ai](https://claude.ai/)
 * [gemini](https://gemini.google.com/)
@@ -148,4 +147,3 @@ Use with care & for inspiration
 If you have something useful, we'd love your contribution
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md)
-
