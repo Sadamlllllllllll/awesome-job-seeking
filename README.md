@@ -79,10 +79,12 @@ A curated list of awesome job seeking resources
 * [ResumeOrbitz](https://resumeorbitz.com) - Free resume builder with AI-generated content, an ATS score checker, and 150+ templates, with no paywall or watermark.
 * [resumeworded](https://resumeworded.com/results-v2)
 * [FoundRole Resume Checker](https://www.foundrole.com/resume-checker) - Shows what an ATS parser actually reads off your resume: detected job title, years of experience, recognized skills, sections and contact details, plus what it loses. Deterministic, so the same resume always returns the same result. Free, no scoring gimmicks.
+* [PDF2gos Resume Maker](https://pdf2gos.pages.dev/resume-maker) - Free resume maker with no sign-up to build and download a resume PDF; part of PDF2gos's 33 free PDF tools.
 
 ### AI Assistants & Prompts
 
 Helpful for anything from career advice, cover letter generation to fine
+
 tuning your resume
 
 * [AimVantage](https://aimvantage.uk) - AI job preparation tool. Upload your CV and a job URL to get a complete prep pack in ~90 seconds: company intel, CV fit score, tailored cover letter (4 tones), mock interview questions with AI evaluation, and a pitch outline. Also offers 20+ free career tools (Cover Letter Roast, Ghost Job Detector, ATS Resume Scanner), no signup required.
@@ -146,3 +148,4 @@ Use with care & for inspiration
 If you have something useful, we'd love your contribution
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md)
+
